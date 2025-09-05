@@ -1,0 +1,43 @@
+# Node & dependencies
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Env
+.env
+.env.*
+
+# Mac / OS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# WeChat Mini Program build artifacts
+miniprogram_npm/
+unpackage/
+dist/
+build/
+
+# Coverage / test
+coverage/
+.jest/
+.jest-cache/
+.jest-test-results.json
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Images merge leftovers
+*.orig
